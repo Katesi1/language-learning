@@ -4,9 +4,9 @@ Nền tảng học ngoại ngữ cá nhân, ưu tiên tiếng Anh giao tiếp v�
 
 ## Chạy website
 - Mở trực tiếp `index.html` trên trình duyệt, hoặc bật GitHub Pages.
-- GitHub: **Settings → Pages → Build and deployment → Deploy from a branch**.
-- Chọn branch `main`, folder `/ (root)`, sau đó Save.
-- Website sẽ được GitHub Pages xuất bản tại `https://katesi1.github.io/language-learning/` sau khi hoàn tất triển khai.
+- GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+- Theo dõi workflow **Deploy static learning site to GitHub Pages** trong tab Actions.
+- Website: https://katesi1.github.io/language-learning/
 
 ## Nội dung phiên bản đầu
 - Dashboard theo dõi 84 buổi học (12 tuần × 7 ngày).
