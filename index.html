@@ -475,6 +475,7 @@ const hskExtraVocab={
 4:["态度 tàidu — thái độ","判断 pànduàn — phán đoán","过程 guòchéng — quá trình","结果 jiéguǒ — kết quả","目的 mùdì — mục đích","原因 yuányīn — nguyên nhân","措施 cuòshī — biện pháp","条件 tiáojiàn — điều kiện","责任 zérèn — trách nhiệm","效果 xiàoguǒ — hiệu quả","安排 ānpái — sắp xếp","保持 bǎochí — duy trì","减少 jiǎnshǎo — giảm bớt","增加 zēngjiā — tăng thêm","适应 shìyìng — thích nghi","交流 jiāoliú — giao lưu","支持 zhīchí — ủng hộ","提供 tígōng — cung cấp","改善 gǎishàn — cải thiện","避免 bìmiǎn — tránh"],
 5:["趋势 qūshì — xu hướng","资源 zīyuán — tài nguyên","效率 xiàolǜ — hiệu suất","判断 pànduàn — phán đoán","证据 zhèngjù — bằng chứng","观点 guāndiǎn — quan điểm","原则 yuánzé — nguyên tắc","范围 fànwéi — phạm vi","价值 jiàzhí — giá trị","现象 xiànxiàng — hiện tượng","逐渐 zhújiàn — dần dần","相对 xiāngduì — tương đối","显然 xiǎnrán — rõ ràng","尽管 jǐnguǎn — mặc dù","因此 yīncǐ — vì vậy","此外 cǐwài — ngoài ra","尤其 yóuqí — đặc biệt là","甚至 shènzhì — thậm chí","实现 shíxiàn — thực hiện","促进 cùjìn — thúc đẩy"]
 };
+Object.keys(hskExtraVocab).forEach(n=>{hskExtraVocab[n]=hskExtraVocab[n].map(x=>{const p=x.split(" — "),first=p[0].split(" "),hanzi=first.shift(),pinyin=first.join(" ");return hanzi+" — "+pinyin+" — "+(p[1]||"")})});
 function hskAllVocab(n){return hskAdvancedData[n].flatMap((u,i)=>u[3].split(";").map(x=>x.trim())).concat(hskExtraVocab[n].map((x,i)=>x+"|extra"+i));}
 function hskExamQuestions(n,variant){
  const all=hskAllVocab(n).map(x=>x.split(" — "));
