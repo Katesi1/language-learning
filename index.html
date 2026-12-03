@@ -41,7 +41,7 @@ const weeks=[
 ['Tổng ôn & ứng dụng','Ôn toàn bộ ngữ pháp, sửa lỗi, viết và hội thoại thực tế.','Bài kiểm tra tổng hợp, viết 100 từ']
 ];
 const dayTopics=[
-['Đại từ nhân xưng và cấu trúc câu','Động từ To be: am/is/are','Danh từ, mạo từ a/an/the','Động từ thường và trật tự câu','Present Simple: câu khẳng định','Present Simple: phủ định và nghi vấn','Ôn tập tuần 1'],
+['Present Simple – thì hiện tại đơn','Động từ To be: am/is/are','Đại từ nhân xưng và cấu trúc câu','Câu khẳng định, phủ định và nghi vấn','Quy tắc chia động từ s/es','Trạng từ tần suất và thói quen','Ôn tập tuần 1'],
 ['Quy tắc thêm s/es','Do và Does trong câu hỏi','Don’t và Doesn’t','Trạng từ tần suất','Vị trí trạng từ trong câu','Lỗi thường gặp với ngôi thứ ba','Kiểm tra tuần 2'],
 ['Cách dùng Present Continuous','Công thức am/is/are + V-ing','Quy tắc thêm ing','Câu phủ định và nghi vấn','Từ chỉ thời điểm hiện tại','Động từ không thường dùng dạng tiếp diễn','Kiểm tra tuần 3'],
 ['So sánh hai thì hiện tại','Dấu hiệu nhận biết theo ngữ cảnh','Stative verbs','Mô tả thói quen và việc đang làm','Hỏi và trả lời về hiện tại','Viết đoạn văn so sánh','Kiểm tra tuần 4'],
@@ -65,6 +65,8 @@ const genericQuiz=[
 ['Chọn dạng phủ định đúng.',['She not work.','She doesn’t work.','She doesn’t works.'],1,'Doesn’t + động từ nguyên mẫu.'],
 ['Từ nào diễn tả tần suất?',['Usually','Yesterday','Tomorrow'],0,'Usually = thường xuyên.']
 ];
+lessons['1-1']=lessons['1-5'];
+
 function lessonData(w,d){let id=(w+1)+'-'+(d+1);if(lessons[id])return lessons[id];let title=dayTopics[w][d];return {title,goal:'Hiểu cách dùng, nhận biết cấu trúc và vận dụng vào câu nói/viết đơn giản.',theory:[['1. Hiểu ý nghĩa trước khi học công thức',title+' là nội dung trọng tâm của buổi này. Hãy xác định người nói muốn diễn tả điều gì, thời điểm nào và mối liên hệ giữa hành động với thời điểm đó.'],['2. Học cấu trúc theo 3 bước','Bắt đầu với câu khẳng định. Sau đó chuyển sang phủ định. Cuối cùng luyện câu hỏi và câu trả lời ngắn. Luôn chú ý chủ ngữ và dạng động từ.'],['3. Đưa vào giao tiếp','Tạo ít nhất 3 câu về bản thân, 2 câu hỏi cho người khác và 1 câu phủ định. Đọc thành tiếng để kết hợp ngữ pháp với phản xạ.']],formula:'Khẳng định → Phủ định → Nghi vấn\nXác định chủ ngữ → chọn trợ động từ → chia động từ chính.',examples:[['I practice English every evening.','Tôi luyện tiếng Anh mỗi tối.'],['She doesn’t understand this question.','Cô ấy không hiểu câu hỏi này.'],['Do you have any questions?','Bạn có câu hỏi nào không?']],tips:['Không chỉ học thuộc tên cấu trúc; hãy tự đặt câu liên quan đến cuộc sống của mình.','Dùng màu khác nhau để đánh dấu chủ ngữ, trợ động từ và động từ chính.','Ôn lại sau 1 ngày, 3 ngày và 7 ngày để tăng khả năng ghi nhớ.'],mistakes:[['Dịch nguyên văn từng từ từ tiếng Việt.','Xác định chủ ngữ và động từ trước khi viết.','Tiếng Anh có trật tự từ tương đối cố định.'],['Chỉ học câu khẳng định.','Luyện cả khẳng định, phủ định và nghi vấn.','Ba dạng câu giúp bạn giao tiếp linh hoạt hơn.']],quiz:genericQuiz}}
 const tenseData=[
 ['Present Simple','Hiện tại đơn','Thói quen, sự thật, sở thích, lịch trình.','S + V(s/es)','S + do/does not + V','Do/Does + S + V...?','usually, often, every day, never','She works every day.','She doesn’t work on Sunday.','Does she work here?','He/She/It thêm s/es ở câu khẳng định. Sau does/doesn’t dùng V nguyên mẫu.'],
