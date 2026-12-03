@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "functions": {
+    "api/check-writing.js": {
+      "maxDuration": 60
+    }
+  }
+}
